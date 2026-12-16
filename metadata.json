@@ -1,0 +1,6 @@
+{
+  "name": "Vante AI Code",
+  "description": "Unified Multi-Model AI Code Workspace with ChatGPT, Claude, and Gemini, automatic failover, ZIP import/export, history tracking, and glassmorphic themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
